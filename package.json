@@ -1,0 +1,17 @@
+{
+  "name": "hsk-sentinel",
+  "version": "1.0.0",
+  "description": "HSK Sentinel — AI trading agent for HSK Chain (HSK Chain Horizon Hackathon, Track 1)",
+  "scripts": {
+    "deploy": "node scripts/deploy.js",
+    "wiggle": "node scripts/wiggle.js",
+    "agent": "node agent/src/index.js",
+    "test:contracts": "npm --prefix contracts test 2>/dev/null || (cd contracts && forge test)",
+    "test:agent": "npm --prefix agent test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ethers": "^6.17.0"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "network": {
+    "rpc": "https://testnet.hsk.xyz",
+    "chainId": 133,
+    "explorer": "https://testnet-explorer.hskchain.net"
+  },
+  "deployer": "0xfa58acf56548466c7B15aD91614d53bE9CDBd980",
+  "deployedAt": "2026-11-30T03:50:29.719Z",
+  "contracts": {
+    "poolA": "0x8014DcaE1Cf046cee838859549320FFFdBBc1B38",
+    "poolB": "0x0610d429dadcdE35252a36AFB97241251a508375",
+    "oracle": "0x1b1ED7Fb9b538F7CDb0Ca6e41B8748Da6A56FD51",
+    "vault": "0x62D7BeFfE6a47C1339F879Ad671D108EbBf792dE",
+    "tokens": {
+      "mHSK": "0x8A45FdB6a39549546FAB82BAAA4ed82cedE157F9",
+      "mUSDC": "0xD593466566F9668D5FaD70aEb2B21FF0345170F0",
+      "mUSDT": "0x4b0A3c52b85A17D9C24a3755a74bE72F7FD37E2C"
+    }
+  },
+  "limits": {
+    "maxTradeSize": "500 mUSDC",
+    "dailyLossCap": "50 mUSDC",
+    "stopLossBps": 500,
+    "maxSlippageBps": 100
+  },
+  "deploymentTxs": {
+    "mHSK": "0xe0aa0ad9076e8f0f0373ba9b896e500ca86270915457dfb07f5f1b77a6653153",
+    "mUSDC": "0x759d1325463337e2305e8607cb8c07c5335ca532ae292b12813a0893c69571f1",
+    "mUSDT": "0x52b71e144f9aa305b587be9ee8bf09db8eceae1d05b793eb807d00ffb487279c",
+    "poolA": "0x93de8164fbd87192c010be9502606fcf7117d54be7baed05db5563ae2f928515",
+    "poolB": "0xd5ba2a922ef2ba0b6ea428879a78e97fb3ac3bd8ea7d4bac194236c8d7113cf7",
+    "oracle": "0xa425124b89639187d782b947853556e5beca18e239a783b57a6d4efcb44c4469",
+    "vault": "0xe909607d5664011978a9077efa9ae1423160974d87d47c52dc86028f39b60312"
+  },
+  "faucet": {
+    "operatorClaim": "0xbbe1fa5065d924228c451b7179b39dbaa3719e3ec54b606c4fcf7c10866ddb60",
+    "wigglerClaim": "0xe5353f46c781b240a3f38f5a9ef7a96d832e1e2b1399b524f0389fff7e6651f2",
+    "amountEachHSK": 0.1
+  },
+  "live": {
+    "dashboard": "http://127.0.0.1:8787",
+    "firstCleanRunTrades": 14,
+    "sampleTradeTxs": [
+      "0x1c68c6d3ff24467d67b15c1ea4b3aae7174d995f4a34ef5e112450b70a4c25b8",
+      "0x7e40e96ae3bf3e7ba1cc83d645b6ce59fea44c919a519544999ffd9599b5b25f",
+      "0x7fa9cca8944e68bf0c48d935ba65f2426201cdedbef4804da540750c6a06cc32"
+    ],
+    "vaultTotalArbProfit": "128.09",
+    "oracleCheckpoints": 42,
+    "verifiedAt": "2026-11-30T03:58:00Z"
+  }
+}

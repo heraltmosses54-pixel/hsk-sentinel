@@ -1,0 +1,10 @@
+*.log
+.env
+.env.anvil
+.env.testnet
+agent/state*.json
+cache/
+deployments-anvil.json
+lib/
+node_modules/
+out/
