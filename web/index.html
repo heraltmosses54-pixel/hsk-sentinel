@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSK Sentinel — AI Trading Agent on HSK Chain</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🛡️ HSK Sentinel</h1>
+  <p class="sub">AI trading agent on HSK Chain · Track 1: AI Agent Trading · <span id="net">testnet</span></p>
+  <p class="status">Status: <strong id="status">starting…</strong> · tick <span id="ticks">0</span> · <span id="updated"></span></p>
+</header>
+<main>
+  <section class="cards">
+    <div class="card"><h2>Pool A · mHSK/mUSDC</h2><div class="big" id="priceA">—</div><div class="small" id="resA"></div></div>
+    <div class="card"><h2>Pool B · mHSK/mUSDT</h2><div class="big" id="priceB">—</div><div class="small" id="resB"></div></div>
+    <div class="card"><h2>Cross-pool spread</h2><div class="big" id="spread">—</div><div class="small">arb bar: 1.5%</div></div>
+    <div class="card"><h2>5-min TWAP</h2><div class="big" id="twap">—</div><div class="small" id="decision"></div></div>
+  </section>
+
+  <section class="cards">
+    <div class="card"><h2>Position</h2><div class="big" id="position">—</div><div class="small" id="entry"></div></div>
+    <div class="card"><h2>Unrealised PnL</h2><div class="big" id="pnl">—</div><div class="small" id="stop"></div></div>
+    <div class="card"><h2>Arbitrage profit</h2><div class="big" id="arb">—</div><div class="small" id="dayloss"></div></div>
+    <div class="card"><h2>Net PnL</h2><div class="big" id="netpnl">—</div><div class="small">unrealised + arb − realised loss</div></div>
+  </section>
+
+  <section class="panel">
+    <h2>Net PnL over time</h2>
+    <canvas id="chart" width="900" height="220"></canvas>
+  </section>
+
+  <section class="split">
+    <div class="panel">
+      <h2>💬 Talk to Sentinel</h2>
+      <p class="hint">Try: “positions”, “pnl”, “price”, “explain”, “set size 50”, “set risk low”, “pause”, “close position”.</p>
+      <div id="chatlog" class="chatlog"></div>
+      <div class="chatrow">
+        <input id="chatinput" type="text" placeholder="Ask Sentinel…" autocomplete="off">
+        <button id="chatsend">Send</button>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>📜 Trade log</h2>
+      <div id="trades" class="trades">No trades yet.</div>
+      <h2>⚙️ Settings</h2>
+      <div id="settings" class="small">—</div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>HSK Sentinel · HSK Chain Horizon Hackathon · Seoul · contracts on HSK Chain testnet (chain 133). Mock tokens only — no real funds.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
